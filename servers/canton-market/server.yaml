@@ -1,0 +1,22 @@
+name: canton-market
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - e-commerce
+    - sourcing
+    - remote
+about:
+  title: Canton Market
+  description: Guangzhou wholesale sourcing for agents — submit RFQs, join the supplier directory, read inquiries and market stats
+  icon: https://www.cantonmarket.org/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://mcp.cantonmarket.org/
+oauth:
+  - provider: canton-market
+    secret:
+      name: canton-market.personal_access_token
+      env: CANTON_MARKET_PERSONAL_ACCESS_TOKEN
